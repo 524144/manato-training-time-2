@@ -1,0 +1,9 @@
+{
+  "appId": "com.personal.manatotraining2",
+  "appName": "Manato Training 2",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
